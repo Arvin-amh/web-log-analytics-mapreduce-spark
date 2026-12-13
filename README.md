@@ -11,12 +11,11 @@ Two data pipelines cover different inputs. Hadoop Streaming summarizes web acces
 ## Repository contents
 
 - `phase1-files/` — Python streaming mappers for hour, average hourly traffic, and IP, plus sum and average reducers.
-- `phase1-files/Report & Screenshots.pdf` — Recorded Hadoop commands and results.
 - `phase2-files/Phase2.ipynb` — Spark session setup, sensor parsing, device metadata joins, windowed aggregation, and notebook output.
 
 ## Run or reproduce
 
-For the streaming phase, use Python 3 and the mapper/reducer pairs documented in the report. For the Spark phase, install Java, PySpark, NumPy, pandas, and JupyterLab, point the notebook at the sensor and device CSV inputs, and execute it from the top.
+For the streaming phase, use Python 3 and pair the hour or IP mapper with `reducer_sum.py`, or the average-traffic mapper with `reducer_avg.py`. For the Spark phase, install Java, PySpark, NumPy, pandas, and JupyterLab, point the notebook at the sensor and device CSV inputs, and execute it from the top.
 
 ## Notes
 
